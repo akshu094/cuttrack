@@ -1,0 +1,14 @@
+VERCEL DEPLOY
+1. Push this folder to a new GitHub repository.
+2. Import the repository in Vercel.
+3. Add OPENAI_API_KEY under Project Settings > Environment Variables.
+4. Deploy (or redeploy after adding the key).
+5. Open the site on your phone and use the camera/photo button.
+
+Local preview:
+  npm install
+  cp .env.example .env.local
+  # Add your OpenAI API key to .env.local
+  npm run dev
+
+The app is a Next.js app. No external database is required for this personal single-browser starter; diary data persists in browser localStorage.

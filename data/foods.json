@@ -1,0 +1,1801 @@
+[
+  {
+    "name": "creatine",
+    "calories": 0.0,
+    "protein": 0.0,
+    "price": 5.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "isabgol",
+    "calories": 20.0,
+    "protein": 0.0,
+    "price": 5.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "coffee full glass",
+    "calories": 198.0,
+    "protein": 8.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "tender coconut",
+    "calories": 80.0,
+    "protein": 0.0,
+    "price": 34.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "empire grilled chicken",
+    "calories": 1200.0,
+    "protein": 120.0,
+    "price": 483.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "ambur biryani",
+    "calories": 800.0,
+    "protein": 35.0,
+    "price": 120.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "dr diet",
+    "calories": 480.0,
+    "protein": 46.0,
+    "price": 200.0,
+    "source": "Excel quick diet"
+  },
+  {
+    "name": "butter masala dosa",
+    "calories": 700.0,
+    "protein": 12.0,
+    "price": 152.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "whey",
+    "calories": 200.0,
+    "protein": 35.0,
+    "price": 138.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "and rameshwaram coffee",
+    "calories": 120.0,
+    "protein": 4.0,
+    "price": 38.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "multivitamin",
+    "calories": 0.0,
+    "protein": 0.0,
+    "price": 10.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "pintola rice cake",
+    "calories": 100.0,
+    "protein": 2.0,
+    "price": 25.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "Twinings tea",
+    "calories": 0.0,
+    "protein": 0.0,
+    "price": 16.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "milld chapati 100g",
+    "calories": 387.0,
+    "protein": 46.0,
+    "price": 25.0,
+    "source": "Excel quick diet"
+  },
+  {
+    "name": "EO - whole wheat 2 slices",
+    "calories": 159.0,
+    "protein": 5.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "akshaykalpa curd",
+    "calories": 287.0,
+    "protein": 3.0,
+    "price": 80.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "muscleblaze multivitamin",
+    "calories": 0.0,
+    "protein": 0.0,
+    "price": 10.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "naturaltein omega 3",
+    "calories": 26.0,
+    "protein": 0.0,
+    "price": 28.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "milld chapati 200g",
+    "calories": 774.0,
+    "protein": 92.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kissan jam",
+    "calories": 285.0,
+    "protein": 0.0,
+    "price": 25.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "ambur kabab",
+    "calories": 800.0,
+    "protein": 84.0,
+    "price": 240.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "medha engagement meal",
+    "calories": 300.0,
+    "protein": 10.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "chapati with palle",
+    "calories": 250.0,
+    "protein": 9.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "seema's coffee half glass",
+    "calories": 100.0,
+    "protein": 4.0,
+    "price": 10.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "jam to finish last chapati",
+    "calories": 30.0,
+    "protein": 0.0,
+    "price": 5.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "jam",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 10.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "vanilla essence",
+    "calories": 0.0,
+    "protein": 0.0,
+    "price": 3.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "modern ww bread",
+    "calories": 243.0,
+    "protein": 9.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "whey (1.5 scoop) coke float",
+    "calories": 200.0,
+    "protein": 35.0,
+    "price": 138.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "modern ww bread 4",
+    "calories": 243.0,
+    "protein": 9.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "saar for chapati",
+    "calories": 100.0,
+    "protein": 3.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "creatine + isabgol",
+    "calories": 20.0,
+    "protein": 0.0,
+    "price": 10.0,
+    "source": "Excel quick diet"
+  },
+  {
+    "name": "multivitamin + omega 3",
+    "calories": 26.0,
+    "protein": 0.0,
+    "price": 38.0,
+    "source": "Excel quick diet"
+  },
+  {
+    "name": "empire saunf",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "sattvam paneer tikka masala",
+    "calories": 300.0,
+    "protein": 10.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "subway teriyaki chicken",
+    "calories": 407.0,
+    "protein": 21.0,
+    "price": 269.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "coconut chutney for chapati",
+    "calories": 175.0,
+    "protein": 4.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kissan jam 1/2",
+    "calories": 142.0,
+    "protein": 0.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "saar/palle for chapati",
+    "calories": 200.0,
+    "protein": 8.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "akshata grilled chicken 1/2",
+    "calories": 400.0,
+    "protein": 40.0,
+    "price": 300.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "apsara popsicle",
+    "calories": 69.0,
+    "protein": 0.0,
+    "price": 120.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "seema's buttermilk",
+    "calories": 150.0,
+    "protein": 5.0,
+    "price": 25.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "yercaud varkey 2 pieces",
+    "calories": 200.0,
+    "protein": 6.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "dinner",
+    "calories": 1060.0,
+    "protein": 80.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "ajji's palle for chapati",
+    "calories": 200.0,
+    "protein": 4.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "mango gojju sakrekutti",
+    "calories": 200.0,
+    "protein": 2.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "misc bites + dessert",
+    "calories": 200.0,
+    "protein": 3.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "plain puffed rice",
+    "calories": 60.0,
+    "protein": 0.0,
+    "price": 10.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "egg custard full",
+    "calories": 636.0,
+    "protein": 80.0,
+    "price": 250.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "frosted ww bread 4 - modern",
+    "calories": 243.0,
+    "protein": 9.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "ajji's saar for chapati",
+    "calories": 150.0,
+    "protein": 1.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "ajji's saar for chapati X3",
+    "calories": 300.0,
+    "protein": 10.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "heritage flavored milk",
+    "calories": 151.0,
+    "protein": 7.0,
+    "price": 30.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "orange lolly",
+    "calories": 60.0,
+    "protein": 0.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "pickle for chapati",
+    "calories": 20.0,
+    "protein": 1.0,
+    "price": 3.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "ambur khuska rice",
+    "calories": 450.0,
+    "protein": 9.0,
+    "price": 60.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "subway extra meat",
+    "calories": 170.0,
+    "protein": 10.0,
+    "price": 90.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "ww bread 4 - modern",
+    "calories": 243.0,
+    "protein": 9.0,
+    "price": 20.0,
+    "source": "Excel calculations"
+  },
+  {
+    "name": "whey (1.5 scoop)",
+    "calories": 200.0,
+    "protein": 35.0,
+    "price": 138.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kissan jam 1/3",
+    "calories": 95.0,
+    "protein": 0.0,
+    "price": 9.0,
+    "source": "Excel calculations"
+  },
+  {
+    "name": "kk dbl egg dbl chicken",
+    "calories": 640.0,
+    "protein": 48.0,
+    "price": 110.0,
+    "source": "Excel quick diet"
+  },
+  {
+    "name": "popeyes chicken breast",
+    "calories": 380.0,
+    "protein": 35.0,
+    "price": 110.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "cornerhouse vanilla x2",
+    "calories": 320.0,
+    "protein": 4.0,
+    "price": 110.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "church street walking",
+    "calories": -350.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "good flippin burgers og smash",
+    "calories": 713.0,
+    "protein": 45.0,
+    "price": 400.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "popeyes chicken thigh",
+    "calories": 280.0,
+    "protein": 14.0,
+    "price": 110.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "apple royal gala",
+    "calories": 90.0,
+    "protein": 0.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "whey (1 scoop)",
+    "calories": 141.0,
+    "protein": 25.0,
+    "price": 92.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "popeyes chicken drumstick",
+    "calories": 160.0,
+    "protein": 14.0,
+    "price": 110.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "cornerhouse peanuts x1",
+    "calories": 80.0,
+    "protein": 4.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "popeyes coating removal",
+    "calories": -100.0,
+    "protein": 0.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "millers twice marinated steak",
+    "calories": 925.0,
+    "protein": 70.0,
+    "price": 900.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "cc kalmi kabab 4 piece",
+    "calories": 1000.0,
+    "protein": 108.0,
+    "price": 320.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "ajji's saar for idli",
+    "calories": 100.0,
+    "protein": 1.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "cc ceylon parotta",
+    "calories": 300.0,
+    "protein": 7.0,
+    "price": 25.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "ajji idli x4",
+    "calories": 175.0,
+    "protein": 5.0,
+    "price": 30.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "majestic walking",
+    "calories": -200.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kissan jam 1/4",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 9.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "Richie rich vanilla double",
+    "calories": 498.0,
+    "protein": 8.0,
+    "price": 160.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "venkatam tea x2",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 24.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kpn tea",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 25.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "vasant nagar walking",
+    "calories": -200.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "shivananda walking",
+    "calories": -100.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "manipal curd rice",
+    "calories": 230.0,
+    "protein": 5.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "manipal hospital upma",
+    "calories": 300.0,
+    "protein": 8.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "manipal cheese sandwich",
+    "calories": 410.0,
+    "protein": 13.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "manipal coconut chutney",
+    "calories": 90.0,
+    "protein": 1.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "chicken momos x8",
+    "calories": 300.0,
+    "protein": 20.0,
+    "price": 80.0,
+    "source": "Excel quick diet"
+  },
+  {
+    "name": "tomato sauce for sandwich",
+    "calories": 22.0,
+    "protein": 0.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "manipal chicken soup",
+    "calories": 150.0,
+    "protein": 15.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "manipal clear chicken soup",
+    "calories": 50.0,
+    "protein": 2.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "manipal honey cake",
+    "calories": 400.0,
+    "protein": 2.0,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "chicken momos x6",
+    "calories": 250.0,
+    "protein": 16.0,
+    "price": 60.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "manipal veg thali",
+    "calories": 500.0,
+    "protein": 12.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "chicken momos x4",
+    "calories": 150.0,
+    "protein": 8.0,
+    "price": 40.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "ginger tea - annapoorna",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 25.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "veg momos x8",
+    "calories": 250.0,
+    "protein": 5.0,
+    "price": 60.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "pickle for bread",
+    "calories": 20.0,
+    "protein": 1.0,
+    "price": 3.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kerala tea - vazhiyoram",
+    "calories": 100.0,
+    "protein": 2.0,
+    "price": 40.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kaalu saar for chapati",
+    "calories": 200.0,
+    "protein": 10.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "walking with seema",
+    "calories": -200.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "tea with seema",
+    "calories": 75.0,
+    "protein": 2.0,
+    "price": 40.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "itihaas al faham chicken",
+    "calories": 1200.0,
+    "protein": 120.0,
+    "price": 504.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "hotel coffee",
+    "calories": 100.0,
+    "protein": 4.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "roti curry",
+    "calories": 450.0,
+    "protein": 17.0,
+    "price": 100.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "burger king chikkajala",
+    "calories": 725.0,
+    "protein": 50.0,
+    "price": 500.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "shivanand shoot walking",
+    "calories": -250.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "amma's veg soup 1/2",
+    "calories": 100.0,
+    "protein": 2.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "amma's veg soup",
+    "calories": 240.0,
+    "protein": 4.0,
+    "price": 30.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "seema's tea - milk",
+    "calories": 100.0,
+    "protein": 2.0,
+    "price": 8.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kanti sweets popcorn",
+    "calories": 120.0,
+    "protein": 1.0,
+    "price": 45.0,
+    "source": "Excel quick diet"
+  },
+  {
+    "name": "millers porkloin steak",
+    "calories": 925.0,
+    "protein": 70.0,
+    "price": 900.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "godda cake",
+    "calories": 220.0,
+    "protein": 2.0,
+    "price": 33.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "jam roll",
+    "calories": 150.0,
+    "protein": 2.0,
+    "price": 33.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "pineapple cake",
+    "calories": 300.0,
+    "protein": 3.0,
+    "price": 33.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "empire ceylon parotta",
+    "calories": 300.0,
+    "protein": 7.0,
+    "price": 25.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "my ww pbj sandwich",
+    "calories": 566.0,
+    "protein": 17.0,
+    "price": 54.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "Today shoot walking",
+    "calories": -200.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "dalkomi cat",
+    "calories": 150.0,
+    "protein": 3.0,
+    "price": 175.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "Tomorrow shoot walking",
+    "calories": -100.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "seema's tea - milk - 1/3",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 8.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "Tomorrow chickpet walking",
+    "calories": -150.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kissan jam 1/5",
+    "calories": 40.0,
+    "protein": 0.0,
+    "price": 4.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "truffles chicken lettuce wrap",
+    "calories": 280.0,
+    "protein": 33.0,
+    "price": 250.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "good flippin burgers kerfuffle",
+    "calories": 745.0,
+    "protein": 45.0,
+    "price": 400.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "truffles rooster burger",
+    "calories": 440.0,
+    "protein": 35.0,
+    "price": 250.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "good flippin burgers tenders",
+    "calories": 799.0,
+    "protein": 70.0,
+    "price": 299.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "walking tea with seema",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "jam roll x2",
+    "calories": 300.0,
+    "protein": 4.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "walking with darshith",
+    "calories": -250.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "VACATION",
+    "calories": 3000.0,
+    "protein": 120.0,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "today walking",
+    "calories": -100.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "tomorrow walking",
+    "calories": -150.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "sickness allowance",
+    "calories": -150.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kerala tea - vazhiyoram x3",
+    "calories": 100.0,
+    "protein": 0.0,
+    "price": 45.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "akshatha grilled chicken",
+    "calories": 1200.0,
+    "protein": 120.0,
+    "price": 483.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "BBP popcorn",
+    "calories": 120.0,
+    "protein": 1.0,
+    "price": 45.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "BBP fried rice",
+    "calories": 300.0,
+    "protein": 5.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kim lee chicken noodles 1/2",
+    "calories": 400.0,
+    "protein": 30.0,
+    "price": 150.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "BBP coffee",
+    "calories": 100.0,
+    "protein": 3.0,
+    "price": 25.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kim lee chicken gravy",
+    "calories": 500.0,
+    "protein": 40.0,
+    "price": 300.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "1/2 ww pbj sandwich",
+    "calories": 283.0,
+    "protein": 8.0,
+    "price": 25.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "chicken sandwich",
+    "calories": 500.0,
+    "protein": 35.0,
+    "price": 218.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "thatha tea - coffee",
+    "calories": 50.0,
+    "protein": 1.0,
+    "price": 24.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "masala omelette",
+    "calories": 240.0,
+    "protein": 18.0,
+    "price": 89.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "watermelon",
+    "calories": 45.0,
+    "protein": 1.0,
+    "price": 49.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "empire chicken kabab",
+    "calories": 135.0,
+    "protein": 8.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "hatti coffee orion",
+    "calories": 80.0,
+    "protein": 2.0,
+    "price": 100.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kanti sweets popcorn 1/3",
+    "calories": 40.0,
+    "protein": 0.0,
+    "price": 15.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "lakeview banana split",
+    "calories": 690.0,
+    "protein": 12.0,
+    "price": 350.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "millers bacon prawns",
+    "calories": 600.0,
+    "protein": 35.0,
+    "price": 885.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "1/2 ww pbd sandwich",
+    "calories": 233.0,
+    "protein": 8.0,
+    "price": 25.0,
+    "source": "Excel quick diet"
+  },
+  {
+    "name": "millers TM steak",
+    "calories": 925.0,
+    "protein": 70.0,
+    "price": 1015.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "leftovers at millers",
+    "calories": -200.0,
+    "protein": null,
+    "price": null,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "venkatam tea",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 24.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "venkatam coffee",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 24.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "good flippin kerfuffle",
+    "calories": 745.0,
+    "protein": 45.0,
+    "price": 400.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "good flippin tenders",
+    "calories": 799.0,
+    "protein": 70.0,
+    "price": 299.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "chicken hakka noodles",
+    "calories": 400.0,
+    "protein": 30.0,
+    "price": 300.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "bk coke float",
+    "calories": 175.0,
+    "protein": 2.0,
+    "price": 86.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "italian cheesy murgh tikka",
+    "calories": 550.0,
+    "protein": 50.0,
+    "price": 495.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "gopizza chk pepp 1 slice",
+    "calories": 175.0,
+    "protein": 6.0,
+    "price": 75.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "locobear popcorn",
+    "calories": 80.0,
+    "protein": 1.0,
+    "price": 100.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "majjige huli melon pieces",
+    "calories": 150.0,
+    "protein": 1.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "apple milkshake half",
+    "calories": 100.0,
+    "protein": 1.0,
+    "price": 30.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "hotel sanman masala dosa",
+    "calories": 600.0,
+    "protein": 12.0,
+    "price": 72.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "shettihalli rice bath",
+    "calories": 500.0,
+    "protein": 12.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "hotel sanman coffee",
+    "calories": 75.0,
+    "protein": 1.0,
+    "price": 22.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "shettihalli khanavali meals",
+    "calories": 600.0,
+    "protein": 20.0,
+    "price": 80.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "shettihalli bhel puri",
+    "calories": 300.0,
+    "protein": 8.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "treat kfs grilled chicken",
+    "calories": 1000.0,
+    "protein": 90.0,
+    "price": 450.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "casino ramaiah grilled chkn",
+    "calories": 1000.0,
+    "protein": 100.0,
+    "price": 523.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "appa's 70th bday cake",
+    "calories": 300.0,
+    "protein": 0.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "mil's kharad chutney",
+    "calories": 100.0,
+    "protein": 0.0,
+    "price": 9.0,
+    "source": "Excel quick diet"
+  },
+  {
+    "name": "payasa",
+    "calories": 150.0,
+    "protein": 0.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "curd rice",
+    "calories": 100.0,
+    "protein": 0.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "puliyogare",
+    "calories": 150.0,
+    "protein": 0.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "BBP chicken",
+    "calories": 500.0,
+    "protein": 30.0,
+    "price": 299.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "tikki puri",
+    "calories": 275.0,
+    "protein": 1.0,
+    "price": 45.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "roadside chicken tikka",
+    "calories": 480.0,
+    "protein": 50.0,
+    "price": 280.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "grilled chicken salad",
+    "calories": 300.0,
+    "protein": 30.0,
+    "price": 299.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "special bhel puri",
+    "calories": 300.0,
+    "protein": 3.0,
+    "price": 45.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "inox tutti frutti ice cream",
+    "calories": 230.0,
+    "protein": 3.0,
+    "price": 200.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "signature chicken breast",
+    "calories": 750.0,
+    "protein": 45.0,
+    "price": 399.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "treat kfs grilled chicken 1/2",
+    "calories": 450.0,
+    "protein": 45.0,
+    "price": 230.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "affogato",
+    "calories": 200.0,
+    "protein": 3.0,
+    "price": 200.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "popeyes",
+    "calories": 1200.0,
+    "protein": 45.0,
+    "price": 546.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "chicken sandwich indigo",
+    "calories": 375.0,
+    "protein": 26.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kfc wow momos",
+    "calories": 864.0,
+    "protein": 36.0,
+    "price": 350.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "panjurli chicken tikka",
+    "calories": 400.0,
+    "protein": 35.0,
+    "price": 250.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "ready cones at home",
+    "calories": 500.0,
+    "protein": 5.0,
+    "price": 125.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "KFC chicken breast x2",
+    "calories": 700.0,
+    "protein": 70.0,
+    "price": 220.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "tarikere chicken + parotta",
+    "calories": 1200.0,
+    "protein": 60.0,
+    "price": 200.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "cbt softy sev puri",
+    "calories": 400.0,
+    "protein": 5.0,
+    "price": 100.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "mysore pak",
+    "calories": 150.0,
+    "protein": 1.0,
+    "price": 5.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "street kulfi x1",
+    "calories": 100.0,
+    "protein": 1.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "train bhel / churmuri",
+    "calories": 150.0,
+    "protein": 2.0,
+    "price": 30.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "street gola",
+    "calories": 100.0,
+    "protein": 0.0,
+    "price": 30.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "tarikere faluda",
+    "calories": 400.0,
+    "protein": 5.0,
+    "price": 100.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "yeshwantpur chicken+parotta",
+    "calories": 1200.0,
+    "protein": 60.0,
+    "price": 200.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "dil pasand",
+    "calories": 250.0,
+    "protein": 2.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "mil's chutney",
+    "calories": 100.0,
+    "protein": 1.0,
+    "price": 9.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "nippat",
+    "calories": 50.0,
+    "protein": 0.0,
+    "price": 5.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "IIWC catered lunch",
+    "calories": 500.0,
+    "protein": 10.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "empire sitaphal falooda",
+    "calories": 350.0,
+    "protein": 5.0,
+    "price": 200.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "amul butterscotch cone",
+    "calories": 280.0,
+    "protein": 5.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "mall of asia inox ice cream",
+    "calories": 425.0,
+    "protein": 3.0,
+    "price": 200.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "good flippin tenders 1/2",
+    "calories": 400.0,
+    "protein": 70.0,
+    "price": 299.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "grilled chicken pasta",
+    "calories": 400.0,
+    "protein": 30.0,
+    "price": 300.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "paperboat chikki",
+    "calories": 75.0,
+    "protein": 1.0,
+    "price": 5.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kfs vanilla cone",
+    "calories": 100.0,
+    "protein": 1.0,
+    "price": 30.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "burger king ice creams",
+    "calories": 800.0,
+    "protein": 10.0,
+    "price": 228.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "dalkomi vanilla ice cream",
+    "calories": 400.0,
+    "protein": 2.0,
+    "price": 270.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "udupi kesari bath",
+    "calories": 350.0,
+    "protein": 4.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "mcaloo tikki",
+    "calories": 339.0,
+    "protein": 8.0,
+    "price": 99.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "richie rich banana split",
+    "calories": 850.0,
+    "protein": 10.0,
+    "price": 420.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "mchicken surprise",
+    "calories": 340.0,
+    "protein": 12.0,
+    "price": 99.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "mil's karad chutney",
+    "calories": 100.0,
+    "protein": 1.0,
+    "price": 9.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "garlic naan",
+    "calories": 250.0,
+    "protein": 5.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "assorted palyas",
+    "calories": 100.0,
+    "protein": 1.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "panjurli chicken tikka  x2",
+    "calories": 800.0,
+    "protein": 70.0,
+    "price": 250.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "special bhel 1/2",
+    "calories": 200.0,
+    "protein": 4.0,
+    "price": 20.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "paneer tikka side dish",
+    "calories": 200.0,
+    "protein": 10.0,
+    "price": 100.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "wow momos",
+    "calories": 350.0,
+    "protein": 15.0,
+    "price": 200.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "apsara malai slice",
+    "calories": 204.0,
+    "protein": 4.0,
+    "price": 150.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "extra chicken for noodles",
+    "calories": 200.0,
+    "protein": 30.0,
+    "price": 150.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "assorted kitchen snacks",
+    "calories": 100.0,
+    "protein": 1.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "st johns lunch",
+    "calories": 680.0,
+    "protein": 48.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "dr diet 1/2",
+    "calories": 240.0,
+    "protein": 23.0,
+    "price": 100.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "beeda",
+    "calories": 100.0,
+    "protein": 1.0,
+    "price": 0.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "shokupan honey toast 2/3rd",
+    "calories": 275.0,
+    "protein": 5.0,
+    "price": 200.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "walls cornetto butterscotch",
+    "calories": 194.0,
+    "protein": 3.0,
+    "price": 40.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "burger king chicken wings",
+    "calories": 300.0,
+    "protein": 22.0,
+    "price": 200.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "burger king coke float",
+    "calories": 175.0,
+    "protein": 2.0,
+    "price": 86.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "hangyo sithaphal ice cream",
+    "calories": 225.0,
+    "protein": 3.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "nagarbhavi fruit chaat",
+    "calories": 135.0,
+    "protein": 2.0,
+    "price": 50.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "starbucks caramel latte",
+    "calories": 150.0,
+    "protein": 4.0,
+    "price": 300.0,
+    "source": "Excel daily log"
+  },
+  {
+    "name": "kolkata kati roll double egg double chicken without oil",
+    "calories": 640.0,
+    "protein": 48.0,
+    "price": 100.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "eggs x4",
+    "calories": 280.0,
+    "protein": 26.0,
+    "price": 60.0,
+    "source": "Excel calculations"
+  },
+  {
+    "name": "milk 120ml nandini blue",
+    "calories": 72.0,
+    "protein": 4.0,
+    "price": 6.0,
+    "source": "Excel calculations"
+  },
+  {
+    "name": "protein 2 scoops vanilla MB",
+    "calories": 284.0,
+    "protein": 50.0,
+    "price": 184.0,
+    "source": "Excel calculations"
+  },
+  {
+    "name": "totals",
+    "calories": 466.0,
+    "protein": 17.0,
+    "price": 45.0,
+    "source": "Excel calculations"
+  },
+  {
+    "name": "cornerhouse vanilla one scoop",
+    "calories": 160.0,
+    "protein": 2.0,
+    "price": 55.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "cornerhouse peanuts one packet",
+    "calories": 80.0,
+    "protein": 4.0,
+    "price": 20.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "cornerhouse almonds",
+    "calories": 230.0,
+    "protein": 8.0,
+    "price": 50.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "peanut butter whole truth",
+    "calories": 223.0,
+    "protein": 8.0,
+    "price": 25.0,
+    "source": "Excel calculations"
+  },
+  {
+    "name": "curryce chicken biriyani",
+    "calories": 800.0,
+    "protein": 40.0,
+    "price": 367.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "popeyes signature chicken - breast",
+    "calories": 380.0,
+    "protein": 35.0,
+    "price": 110.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "popeyes signature chicken - thigh",
+    "calories": 280.0,
+    "protein": 14.0,
+    "price": 110.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "popeyes signature chicken - drumstick",
+    "calories": 160.0,
+    "protein": 14.0,
+    "price": 110.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "one steel glass nandini blue milk",
+    "calories": 105.0,
+    "protein": 2.0,
+    "price": 12.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "1 small steel spoon sugar",
+    "calories": 40.0,
+    "protein": 0.0,
+    "price": 1.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "seema's homemade milk tea",
+    "calories": 132.0,
+    "protein": 2.0,
+    "price": 8.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "seema's homemade milk coffee",
+    "calories": 132.0,
+    "protein": 2.0,
+    "price": 8.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "chicken county kalmi kabab 1 piece",
+    "calories": 250.0,
+    "protein": 27.0,
+    "price": 80.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "chicken county ceylon parotta",
+    "calories": 300.0,
+    "protein": 7.0,
+    "price": 25.0,
+    "source": "Excel cravings"
+  },
+  {
+    "name": "ww pbj sandwich",
+    "calories": 566.0,
+    "protein": 17.0,
+    "price": 54.0,
+    "source": "Excel cravings"
+  }
+]
